@@ -1,6 +1,6 @@
 # RWCO Coaches Training
 
-_Updated 2026-11-28 16:08 (Kigali). Solves are collected automatically from your judge accounts._
+_Updated 2026-11-28 23:38 (Kigali). Solves are collected automatically from your judge accounts._
 
 ## Current problems: S01 (discussed 2026-11-28)
 
@@ -27,13 +27,18 @@ _Updated 2026-11-28 16:08 (Kigali). Solves are collected automatically from your
 | # | Coach | Attended | Before session | In session | Upsolve | Total |
 |---|---|---|---|---|---|---|
 | 1 | Kagaba Etienne | 0 | 3 | 0 | 0 | **3** |
-| 2 | NDATIMANA Bienvenu | 0 | 1 | 0 | 0 | **1** |
-| 3 | Fulgence NIYOMUKIZA | 0 | 1 | 0 | 0 | **1** |
-| 4 | GANZA Gad Prince | 0 | 0 | 0 | 0 | **0** |
-| 5 | Kubwayo Joseph | 0 | 0 | 0 | 0 | **0** |
-| 6 | Fabrice NIYONGIRA | 0 | 0 | 0 | 0 | **0** |
-| 7 | Mizero Lucky Gall | 0 | 0 | 0 | 0 | **0** |
-| 8 | ISHIMWE Frank | 0 | 0 | 0 | 0 | **0** |
-| 9 | Jado Fils SEZIKEYE | 0 | 0 | 0 | 0 | **0** |
-| 10 | Abumugisha Barnabe | 0 | 0 | 0 | 0 | **0** |
-| 11 | IMURINDE Peace | 0 | 0 | 0 | 0 | **0** |
+| 2 | Kubwayo Joseph | 1 | 0 | 0 | 2 | **2** |
+| 3 | NIYONKURU Esther | 1 | 2 | 0 | 0 | **2** |
+| 4 | NDATIMANA Bienvenu | 1 | 1 | 0 | 0 | **1** |
+| 5 | Fulgence NIYOMUKIZA | 1 | 1 | 0 | 0 | **1** |
+| 6 | GANZA Gad Prince | 1 | 0 | 0 | 0 | **0** |
+| 7 | Mizero Lucky Gall | 1 | 0 | 0 | 0 | **0** |
+| 8 | Abumugisha Barnabe | 1 | 0 | 0 | 0 | **0** |
+| 9 | TUYISHIME Donatien | 1 | 0 | 0 | 0 | **0** |
+| 10 | Claire Niyigena | 1 | 0 | 0 | 0 | **0** |
+| 11 | Fabrice NIYONGIRA | 0 | 0 | 0 | 0 | **0** |
+| 12 | ISHIMWE Frank | 0 | 0 | 0 | 0 | **0** |
+| 13 | Jado Fils SEZIKEYE | 0 | 0 | 0 | 0 | **0** |
+| 14 | IMURINDE Peace | 0 | 0 | 0 | 0 | **0** |
+| 15 | NIYOKWIZERA JEAN D AMOUR | 0 | 0 | 0 | 0 | **0** |
+| 16 | Promesse RUKUNDO | 0 | 0 | 0 | 0 | **0** |
