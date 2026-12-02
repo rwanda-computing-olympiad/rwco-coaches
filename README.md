@@ -1,26 +1,26 @@
 # RWCO Coaches Training
 
-_Updated 2026-12-02 13:12 (Kigali). Solves are collected automatically from your judge accounts._
+_Updated 2026-12-02 13:49 (Kigali). Solves are collected automatically from your judge accounts._
 
-## Current problems: S01 (discussed 2026-11-28)
+## Current problems: S02 (discussed 2026-12-12)
 
 ### G1 · Foundations (800–1300)
-- **A.** [The Good Array](https://codeforces.com/problemset/problem/1839/A)
-- **B.** [Forked!](https://codeforces.com/problemset/problem/1904/A)
-- **C.** [Remembering the Days](https://atcoder.jp/contests/abc317/tasks/abc317_c)
-- **D.** [Yarik and Musical Notes](https://codeforces.com/problemset/problem/1899/D)
+- **A.** [Nene's Game](https://codeforces.com/problemset/problem/1956/A)
+- **B.** [Sum of product of pairs](https://atcoder.jp/contests/abc177/tasks/abc177_c)
+- **C.** [Begginer's Zelda](https://codeforces.com/problemset/problem/1905/B)
+- **D.** [Hidden Integer](https://cses.fi/problemset/task/3112)
 
 ### G2 · Intermediate (1400–1700)
-- **A.** [Bitmask](https://atcoder.jp/contests/abc301/tasks/abc301_d)
-- **B.** [String Equivalence](https://atcoder.jp/contests/panasonic2020/tasks/panasonic2020_d)
-- **C.** [Decreasing String](https://codeforces.com/problemset/problem/1886/C)
-- **D.** [Just one](https://atcoder.jp/contests/abc226/tasks/abc226_e)
+- **A.** [K-Divisible Subarrays](https://atcoder.jp/contests/abc473/tasks/abc473_e)
+- **B.** [Maximum Crossings (Hard Version)](https://codeforces.com/problemset/problem/1676/H2)
+- **C.** [Tree Distance](https://atcoder.jp/contests/abc451/tasks/abc451_e)
+- **D.** [Bitwise Operation Wizard](https://codeforces.com/problemset/problem/1936/A)
 
 ### G3 · Advanced (1800–2100)
-- **A.** [Playing Tag on Tree](https://atcoder.jp/contests/abc148/tasks/abc148_f)
-- **B.** [Chord Crossing](https://atcoder.jp/contests/abc405/tasks/abc405_f)
-- **C.** [Gifts Order](https://codeforces.com/problemset/problem/2057/D)
-- **D.** [Subsequences of Length Two](https://codeforces.com/problemset/problem/1409/F)
+- **A.** [Guess the Cycle Size](https://codeforces.com/problemset/problem/1729/E)
+- **B.** [Rearrange Query](https://atcoder.jp/contests/abc367/tasks/abc367_f)
+- **C.** [Nene and the Mex Operator](https://codeforces.com/problemset/problem/1956/D)
+- **D.** [Copy Query](https://atcoder.jp/contests/abc453/tasks/abc453_g)
 
 ## Leaderboard
 
@@ -42,3 +42,7 @@ _Updated 2026-12-02 13:12 (Kigali). Solves are collected automatically from your
 | 14 | IMURINDE Peace | 0 | 0 | 0 | 0 | **0** |
 | 15 | NIYOKWIZERA JEAN D AMOUR | 0 | 0 | 0 | 0 | **0** |
 | 16 | Promesse RUKUNDO | 0 | 0 | 0 | 0 | **0** |
+
+## Past sessions
+
+- [S01](sessions/S01.md)
