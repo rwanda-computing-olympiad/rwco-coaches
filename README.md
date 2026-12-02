@@ -1,6 +1,6 @@
 # RWCO Coaches Training
 
-_Updated 2026-11-28 23:38 (Kigali). Solves are collected automatically from your judge accounts._
+_Updated 2026-12-02 13:12 (Kigali). Solves are collected automatically from your judge accounts._
 
 ## Current problems: S01 (discussed 2026-11-28)
 
@@ -26,7 +26,7 @@ _Updated 2026-11-28 23:38 (Kigali). Solves are collected automatically from your
 
 | # | Coach | Attended | Before session | In session | Upsolve | Total |
 |---|---|---|---|---|---|---|
-| 1 | Kagaba Etienne | 0 | 3 | 0 | 0 | **3** |
+| 1 | Kagaba Etienne | 0 | 3 | 0 | 1 | **4** |
 | 2 | Kubwayo Joseph | 1 | 0 | 0 | 2 | **2** |
 | 3 | NIYONKURU Esther | 1 | 2 | 0 | 0 | **2** |
 | 4 | NDATIMANA Bienvenu | 1 | 1 | 0 | 0 | **1** |
